@@ -40,7 +40,7 @@ npm run dev
 
 ## Test Login Credentials
 
-- Usernames are listed in `users_list.json`.
+- Usernames are listed in `user_list.json`.
 - Select any username from that file.
 - Password for all users: `test1234`
 
